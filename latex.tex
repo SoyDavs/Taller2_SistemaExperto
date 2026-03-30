@@ -1,0 +1,167 @@
+\documentclass[conference]{IEEEtran}
+\usepackage{amsmath,amssymb}
+\usepackage{graphicx}
+\usepackage{listings}
+\usepackage{url}
+\usepackage{longtable}
+\usepackage{appendix}
+\usepackage{xcolor}
+\usepackage{float}
+\renewcommand{\refname}{References}
+\renewcommand{\abstractname}{Abstract}
+\renewcommand{\IEEEkeywordsname}{KeyWords}
+\renewcommand{\appendixname}{Appendices}
+
+% Configuración para usar una sola columna
+\renewcommand{\baselinestretch}{1.0}
+\setlength{\columnsep}{0pt}
+\onecolumn
+
+\lstset{ 
+  language=Python,
+  basicstyle=\footnotesize\ttfamily,
+  numbers=left,
+  numberstyle=\tiny,
+  stepnumber=1,
+  numbersep=5pt,
+  backgroundcolor=\color{white},
+  showspaces=false,
+  showstringspaces=false,
+  showtabs=false,
+  frame=single,
+  breaklines=true,
+  breakatwhitespace=false,
+  tabsize=4
+}
+
+\begin{document}
+
+\title{Sistema Experto para la Identificación Taxonómica de Animales Mediante Reglas de Producción y Motor de Inferencia en Experta en Python}
+\author{\IEEEauthorblockN{Edwin David Martinez Gomez, Juan David Muñoz Eslava}
+\IEEEauthorblockA{Universidad Pedagógica y Tecnológica de Colombia \\
+edwin.martinez04@uptc.edu.co \\ juan.munoz16@uptc.edu.co}}
+\maketitle
+
+\begin{abstract}
+Este documento presenta el diseño e implementación de un sistema experto basado en reglas enfocado en la identificación taxonómica de animales. La arquitectura propuesta utiliza el motor de inferencia \textit{experta} en Python, implementando un mecanismo de encadenamiento hacia adelante fundamentado en el algoritmo RETE para evaluar sistemáticamente variables biológicas observables como la morfología, hábitat y dieta. Además, el sistema incorpora una interfaz gráfica de usuario (GUI) desarrollada en PyQt5 que facilita la interacción con el usuario y proporciona trazabilidad del proceso deductivo. Los resultados demuestran la viabilidad y eficiencia de la Inteligencia Artificial simbólica en la clasificación estructurada de especies, permitiendo una toma de decisiones transparente y trazable.
+\end{abstract}
+
+\begin{IEEEkeywords}
+Sistemas Expertos, Inteligencia Artificial Simbólica, Identificación Taxonómica, Encadenamiento Hacia Adelante, Algoritmo RETE, Python.
+\end{IEEEkeywords}
+
+\section{Introduction}
+
+\subsection{\textbf{Context}}
+
+El modelado del conocimiento experto y la automatización de la toma de decisiones son dos de las aplicaciones más importantes de la Inteligencia Artificial. Para dominios específicos de información clasificable, como la biología, la identificación taxonómica de animales se basa en la evaluación sistemática de varias variables, como el hábitat, el tipo de alimentación, la morfología, y el patrón de reproducción. El escenario es ideal para la implementación de sistemas computacionales basados en la representación del conocimiento.\cite{delpino2024deep}
+
+
+\subsection{\textbf{Problem}}
+
+El proceso de clasificar a un animal en una estructura taxonómica determinada (por ejemplo, clase, orden, familia, etc.) implica la correlación precisa de varios factores observacionales. La falta de un sistema estandarizado en el proceso de interrelacionar variables, ya sea de manera manual o no, plantea problemas en el acceso a clasificaciones precisas en un corto período de tiempo. De esta manera, surge la necesidad de un sistema automatizado capaz de procesar esta información empírica de manera lógica, emulando el proceso de deducción realizado por un experto en el área.\cite{zhang2024survey}
+
+\subsection{\textbf{Challenge}}
+
+El principal desafío técnico de este proyecto es convertir el conocimiento biológico en una arquitectura computacional funcional. Para lograrlo, es necesario crear estrictamente una base de conocimiento organizada en términos de reglas de producción lógica. Además, es necesario configurar apropiadamente el mecanismo de inferencia lógica mediante encadenamiento hacia adelante o hacia atrás mediante herramientas de mecanismo de inferencia específicas en Python (evitando así la duplicación de herramientas en términos de equipo de trabajo). Es necesario asegurarse de que el sistema evalúe apropiadamente las premisas para llegar a una conclusión taxonómica válida.\cite{perez2025camera}
+
+\subsection{\textbf{Objectives}}
+
+Para dar solución a este planteamiento, el proyecto persigue los siguientes objetivos principales:
+\begin{itemize}
+    \item Diseñar e implementar un sistema experto orientado a la identificación taxonómica de animales, aplicando los fundamentos de la Inteligencia Artificial para la representación del conocimiento y la automatización de la toma de decisiones.
+    \item Construir una base de conocimiento estructurada basada en reglas de producción, que permita evaluar sistemáticamente variables biológicas clave como el hábitat, la morfología, el tipo de alimentación y los patrones de reproducción.
+    \item Desarrollar el motor de inferencia utilizando la biblioteca experta (basada en Python), configurando los mecanismos de evaluación lógica (encadenamiento) necesarios para procesar las reglas empíricas y deducir la clasificación taxonómica exacta (clase, orden o familia).
+    \item Implementar una Interfaz Gráfica de Usuario (GUI) robusta mediante PyQt5, que garantice una interacción fluida con el usuario final, permitiendo la captura intuitiva de las características del espécimen y la visualización clara de los resultados emitidos por el sistema experto.
+\end{itemize}
+
+
+\section{Background}
+
+La identificación de especies por medio de algoritmos de maquina es algo que se ha trabajado desde muchos ángulos, donde hoy en día se ve una pelea entre los modelos de redes neuronales y los sistemas de reglas. Por ejemplo, Zhang et al. \cite{zhang2024survey} hicieron una revisión de más de 50 artículos donde se nota que las redes neuronales convolucionales (CNN) son las que mandan para reconocer animales en fotos de cámaras trampa, esto es porque hay una cantidad absurda de fotos, como 1.300 millones de imágenes de animales, que todavía no se han clasificado en las bases de datos. Para que esto no sea tan pesado, Perez et al. \cite{perez2025camera} proponen usar arquitecturas de aprendizaje profundo pero mezcladas con la taxonomía biológica, lo que ayuda a que un solo modelo no tenga que cargar con todo el trabajo de clasificar miles de especies a la vez.
+
+Por otro lado, la IA simbólica, que es la de los sistemas expertos, no se ha quedado atrás, sobre todo cuando hay que manejar la incertidumbre. Kovas y Hatzilygeroudis \cite{kovas2024acres} plantearon un marco llamado ACRES que sirve para crear sistemas expertos basados en reglas casi que automáticamente a partir de datos, lo que es muy útil cuando no se tiene todo claro. De hecho, analizando el tema de la biodiversidad acuática, Boudry \cite{boudry2024ai} menciona que la tendencia que viene más fuerte es mezclar estos dos mundos: el aprendizaje de las redes y la lógica de los símbolos, que es lo que llaman IA neuro-simbólica. Según Shehata \cite{shehata2025neurosymbolic}, aunque la mayoría se enfoca solo en que la máquina aprenda, todavía hace falta que los modelos expliquen por qué toman esas decisiones, y ahí es donde los sistemas expertos ganan puntos porque son más fáciles de entender, como dice Siva \cite{siva2025expert}.
+
+En cuanto a herramientas prácticas, existen cosas como RecGen \cite{recgen2025}, que es una arquitectura en Python y Django para crear sistemas de reglas sin tener que ser un experto programador, lo que demuestra que el paradigma simbólico sigue vivito y coleando. Aunque gente como Del Pino \cite{delpino2024deep} diga que con redes profundas se llega a más del 90\% de precisión en mamíferos, el problema sigue siendo que necesitas millones de fotos para entrenarlas, y eso es una limitante estructural muy brava. Por eso mismo, en sitios como América Latina, donde no siempre hay supercomputadores, se están usando más los sistemas de soporte a la decisión basados en reglas, porque son mucho más viables y fáciles de correr con pocos recursos, tal como lo cuenta Ríos \cite{rios2025biodiversidad}.
+
+
+\section{Proposed Methodology}
+
+La metodología adoptada para el desarrollo de este sistema experto se estructura en tres fases fundamentales: la construcción de la base de conocimiento estructurada, la implementación del motor de inferencia lógico y el desarrollo de la interfaz de interacción empírica.
+
+\subsection{\textbf{Knowledge Representation}}
+El núcleo epistemológico del sistema reside en su base de conocimiento, la cual fue modelada utilizando un paradigma declarativo fundamentado en reglas de producción del tipo antecedente-consecuente (SI-ENTONCES). La información biológica empírica fue parametrizada en variables discretas (por ejemplo: posee plumas, dieta carnívora, pone huevos), las cuales construyen jerárquicamente la ruta clasificatoria desde características fenotípicas amplias hacia clasificaciones taxonómicas específicas como clase, orden y familia. 
+
+\subsection{\textbf{Inference Motor and Algorithmic Strategies}}
+
+El razonamiento automatizado fue fundamentado sobre la biblioteca \textit{experta} en Python. A diferencia de un simple árbol de decisiones procedimental, la inteligencia artificial de este sistema fue provista de dos estrategias lógicas complementarias de inferencia: Encadenamiento hacia Adelante y Encadenamiento hacia Atrás, resueltos mediante implementaciones estructurales diferentes.
+
+\subsubsection{\textbf{Forward Chaining y el Algoritmo RETE}}
+La inferencia guiada por los datos opera mediante el encadenamiento hacia adelante sustentado por el algoritmo RETE \cite{forgy1982rete}. En su núcleo, el compilador RETE traduce el conjunto de reglas de producción (condiciones antecedentes) en un Grafo Dirigido Acíclico (DAG) altamente eficiente y en memoria. La red se subdivide fundamentalmente en Nodos Alfa (que evalúan características estáticas unarias como \textit{cubierta\_corporal="pelaje"}) y Nodos Beta (encargados de combinar deductivamente múltiples condiciones). Cuando el especialista suministra un axioma inicial a la memoria de trabajo temporal, este dato ingresa por la raíz propagándose mediante \textit{tokens} a lo largo del grafo experiencial. Sólo si todos los requisitos de una determinada jerarquía se conectan exitosamente, el nodo terminal de la regla dispara su \textit{instanciación}, agregando recursivamente nuevos hechos inferidos (como por ejemplo, el reconocimiento del filo taxonómico o clase biológica) al entorno global. Una vez la propagación en red converge iterativamente a un límite finito, se logra la identificación estática exhaustiva del taxón derivado sin iterar lógicas redundantes, logrando un orden computacional sumamente superior a los modelos de inferencia secuenciales ingenuos.
+
+\subsubsection{\textbf{Backward Chaining o Inferencia Basada en Metas}}
+En contraposición, para validar hipótesis taxonómicas estrictas, el sistema implementa un motor algorítmico guiado por metas lógicas (\textit{Goal-Driven Search}) basado en la evaluación inversa heurística superficial recursiva profunda. Durante su validación, el autómata recibe una hipótesis empírica específica conclusiva a demostrar (\textit{Ej: Clase = Mammalia}). A diferencia del paradigma previo, la rutina extrae de forma abstracta la sintaxis pre-declarada en \textit{experta} operando direccionalmente en reversa; comienza por localizar la meta entre los bloques lógicos terminales (conclusiones) de todas las reglas del set paramétrico biológico.
+
+Al encontrarse la regla resolutoria estructural primaria, esta se incorpora como el nodo vigente primario en un Árbol Formal de Pruebas. Sus pre-condiciones estrictas (antecedentes) mutan lógicamente para concebirse como nuevas Sub-metas obligatorias requeridas. Posteriormente, la estrategia algorítmica resuelve bajo recursión profunda explorando confirmación contra los axiomas observacionales proveídos de primera mano por los usuarios, de tal forma que interviene activando poda sobre cualquier ramificación redundante o dependencias puramente cíclicas. Toda la dinámica computacional asintótica ahorra valioso tiempo procesal evaluando el linaje taxonómico del ejemplar evaluando un subconjunto ínfimo y selectivo de variables morfológicas sin obligar determinismo en variables no concluyentes \cite{shortliffe1976computer}.
+
+La simetría metodológica de los dos esquemas lógicos obliga un nivel superior de trazabilidad pericial; por consiguiente, las capas informáticas subyacentes incorporan una estructura de auditoría unificada integradora, lo cual permite registrar paso a paso su ramificación profunda almacenándola formalmente bajo componentes topológicos transparentes verificables de meta-estado, característica instrumental definitoria de la nueva Inteligencia Artificial Explicable (\textit{XAI} u \textit{Explainable AI}) y el conocimiento experto histórico \cite{feigenbaum1984knowledge}.
+
+\subsection{\textbf{Graphical Interface Integration}}
+La usabilidad y accesibilidad fue abordada mediante el diseño de una Interfaz Gráfica de Usuario (GUI) construida sobre el framework PyQt5. Esta interfaz no solo sirve como puente para la obtención de parámetros observables bajo los cuales inicializar las premisas del sistema, sino que expone el historial de validación del motor de inferencia. Esto proporciona transparencia cognitiva sobre las razones por las cuales el mecanismo deductivo llegó o falló en llegar a un postulado taxonómico particular.
+
+\section{Results and Discussion}
+
+Se llevaron a cabo pruebas paramétricas iterativas proveyendo conjuntos mixtos de características biológicas orientadas a evaluar consistencia. Los resultados evidencian un comportamiento determinista robusto; el algoritmo RETE ejecutado bajo el envoltorio computacional de \textit{experta} logra deducir satisfactoriamente las clasificaciones taxonómicas deseadas basándose en la conjunción de los rasgos morfológicos correctos introducidos por los peritos, demostrando la capacidad del encadenamiento hacia adelante de correlacionar múltiples fuentes atómicas de evidencia biológica en una resolución conjunta en un tiempo asintótico favorable.
+
+Un punto de discusión central es la escalabilidad y eficiencia de la arquitectura declarativa de inferencia. A diferencia de los enfoques basados estrictamente en el \textit{Deep Learning} que demandan enormes conjuntos de entrenamiento computacional intensivo para la discriminación de especies \cite{delpino2024deep}, la conceptualización taxonómica como un espacio de estados gobernado por reglas lógico-semánticas permite integrar el conocimiento empurico con suma precisión representativa reduciendo al máximo la necesidad de entrenamiento paramétrico \cite{geng2024hybrid}. 
+
+A ello se aúna la característica más prominente de los enfoques fundamentales de IA y que es observable como resultado en la GUI: la explicabilidad o \textit{Explainability}. Cada ramificación deductiva del autómata \textit{experta} puede ser interpretada directamente por biólogos y analistas, proporcionando validación racional inmediata a la lógica lograda por la máquina frente al mero enfoque de caja negra de otros métodos predictivos \cite{siva2025expert}.
+
+\section{Conclusions and Future Work}
+\subsection{\textbf{Conclusions}}
+
+El desarrollo de este sistema experto corrobora la vigencia, flexibilidad y solidez de las técnicas de la inteligencia artificial simbólica aplicadas a la inferencia clasificatoria en ciencias naturales. La configuración sistémica de un modelo taxonómico animal por intermedio de reglas lógicas y el algoritmo RETE en Python demuestra que la representación del conocimiento explícito permite automatizaciones deducidas eficientes, determinantes y trazables. Por su parte, la adición de una traza algorítmica expuesta en una interfaz gráfica robusta certifica al sistema como un recurso consultivo transparente y confiable.
+
+\subsection{\textbf{Future Work}}
+
+Como proyección a futuro, se sugiere la integración práctica de arquitecturas Neuro-Simbólicas \cite{boudry2024ai, shehata2025neurosymbolic}. En una etapa subsiguiente, el sistema experto podría alimentarse del preprocesamiento de características morfológicas generadas a partir de redes neuronales convolucionales aplicadas sobre contenido audiovisual y fotográfico del espécimen, consolidando una herramienta autonómica integral. Paralelamente, las bases de conocimiento deben ser expandidas estructuralmente para permitir la validación en presencia de datos incompletos bajo lógicas difusas (\textit{Fuzzy Logic}) permitiendo incorporar nuevas especies sin resentir el rendimiento inferencial \cite{kovas2024acres}.
+\appendices
+\section{\textbf{Código de la aplicación}}
+
+El código fuente se proporciona en un archivo comprimido adjunto en la misma carpeta del documento. Este incluye la implementación completa en Python, junto con los casos de prueba utilizados.
+
+\begin{thebibliography}{00}
+
+\bibitem{mayr1969principles} E. Mayr, \textit{Principles of Systematic Zoology}. New York: McGraw-Hill, 1969.
+
+\bibitem{zhang2024survey} Y. Zhang et al., ``A Comprehensive Survey of Animal Identification: Exploring Data Sources, AI Advances, Classification Obstacles and the Role of Taxonomy,'' \textit{Int. J. Intell. Syst.}, vol. 2024, Article ID 7033535, Oct. 2024. DOI: 10.1155/2024/7033535.
+
+\bibitem{perez2025camera} R. Pérez et al., ``Addressing Significant Challenges for Animal Detection in Camera Trap Images: A Novel Deep Learning-Based Approach,'' \textit{Sci. Rep.}, vol. 15, p. 16191, May 2025. DOI: 10.1038/s41598-025-90249-z.
+
+\bibitem{kovas2024acres} K. Kovas and I. Hatzilygeroudis, ``ACRES: A Framework for (Semi)Automatic Generation of Rule-Based Expert Systems with Uncertainty from Datasets,'' \textit{Expert Syst.}, vol. 41, no. 9, e13723, Sep. 2024. DOI: 10.1111/exsy.13723.
+
+\bibitem{boudry2024ai} C. Boudry et al., ``Artificial Intelligence in Aquatic Biodiversity Research: A PRISMA-Based Systematic Review,'' \textit{Diversity}, 2025. DOI: 10.3390/d17050000.
+
+\bibitem{shehata2025neurosymbolic} M. Shehata et al., ``Neuro-Symbolic AI in 2024: A Systematic Review,'' \textit{arXiv}, 2501.05435, Jan. 2025. [Online]. Available: \url{https://arxiv.org/abs/2501.05435}.
+
+\bibitem{siva2025expert} Siva Sai et al., ``Applications and Advances of Expert Systems in Knowledge Engineering,'' \textit{Expert Syst.}, Feb. 2025. DOI: 10.1111/exsy.14000.
+
+\bibitem{recgen2025} M. Sheikhkhoshkar et al., ``RecGen: No-Coding Shell of Rule-Based Expert System with Digital Twin and Capability-Driven Approach,'' \textit{Appl. Sci.}, vol. 15, no. 19, p. 10482, 2025. DOI: 10.3390/app151910482.
+
+\bibitem{geng2024hybrid} X. Geng et al., ``Hybrid Rule-Based Classification by Integrating Expert Knowledge and Data,'' \textit{Inf. Sci.}, vol. 679, Jul. 2024. DOI: 10.1016/j.ins.2024.121066.
+
+\bibitem{delpino2024deep} A. Del Pino et al., ``Classification of Animal Species via Deep Neural Networks and Species Distribution Modeling: A Systematic Review,'' \textit{Artif. Intell. Rev.}, 2024. DOI: 10.1007/s10462-024-11074-w.
+
+\bibitem{rios2025biodiversidad} M. A. Ríos-García et al., ``Rule-Based Decision Support Systems for Biodiversity Monitoring in Latin America,'' \textit{Ecol. Inform.}, vol. 85, 2025. DOI: 10.1016/j.ecoinf.2024.102900.
+
+\bibitem{forgy1982rete} C. L. Forgy, ``Rete: A Fast Algorithm for the Many Pattern/Many Object Pattern Match Problem,'' \textit{Artif. Intell.}, vol. 19, no. 1, pp. 17--37, 1982.
+
+\bibitem{feigenbaum1984knowledge} E. A. Feigenbaum, ``Knowledge Engineering,'' \textit{Ann. New York Acad. Sci.}, vol. 426, pp. 91--107, 1984.
+
+\bibitem{shortliffe1976computer} E. H. Shortliffe, \textit{Computer-Based Medical Consultations: MYCIN}. New York: Elsevier, 1976.
+
+\bibitem{experta2023} Experta Dev. Team, \textit{Experta: Expert System Shell for Python}, 2023. [Online]. Available: \url{https://github.com/nilp0inter/experta}.
+
+\end{thebibliography}
+
+\end{document}

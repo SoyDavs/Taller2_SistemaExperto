@@ -1,0 +1,1715 @@
+[
+  {
+    "id": "ESP_001",
+    "nombre": "León africano",
+    "condiciones": {
+      "columna_vertebral": "sí",
+      "cubierta_corporal": "pelaje",
+      "temperatura": "homeotermo",
+      "alimentacion": "carnívoro",
+      "locomocion": "camina",
+      "tamaño": "grande",
+      "habitat": "terrestre",
+      "extremidades": "cuatro_patas"
+    }
+  },
+  {
+    "id": "ESP_002",
+    "nombre": "Tigre de Bengala",
+    "condiciones": {
+      "columna_vertebral": "sí",
+      "cubierta_corporal": "pelaje",
+      "temperatura": "homeotermo",
+      "alimentacion": "carnívoro",
+      "locomocion": "camina",
+      "tamaño": "grande",
+      "habitat": "terrestre",
+      "extremidades": "cuatro_patas"
+    }
+  },
+  {
+    "id": "ESP_003",
+    "nombre": "Jaguar",
+    "condiciones": {
+      "columna_vertebral": "sí",
+      "cubierta_corporal": "pelaje",
+      "temperatura": "homeotermo",
+      "alimentacion": "carnívoro",
+      "locomocion": "camina",
+      "tamaño": "grande",
+      "habitat": "terrestre",
+      "extremidades": "cuatro_patas"
+    }
+  },
+  {
+    "id": "ESP_004",
+    "nombre": "Leopardo",
+    "condiciones": {
+      "columna_vertebral": "sí",
+      "cubierta_corporal": "pelaje",
+      "temperatura": "homeotermo",
+      "alimentacion": "carnívoro",
+      "locomocion": "camina",
+      "tamaño": "mediano",
+      "habitat": "terrestre",
+      "extremidades": "cuatro_patas"
+    }
+  },
+  {
+    "id": "ESP_005",
+    "nombre": "Guepardo",
+    "condiciones": {
+      "columna_vertebral": "sí",
+      "cubierta_corporal": "pelaje",
+      "temperatura": "homeotermo",
+      "alimentacion": "carnívoro",
+      "locomocion": "camina",
+      "tamaño": "mediano",
+      "habitat": "terrestre",
+      "extremidades": "cuatro_patas"
+    }
+  },
+  {
+    "id": "ESP_006",
+    "nombre": "Puma",
+    "condiciones": {
+      "columna_vertebral": "sí",
+      "cubierta_corporal": "pelaje",
+      "temperatura": "homeotermo",
+      "alimentacion": "carnívoro",
+      "locomocion": "camina",
+      "tamaño": "mediano",
+      "habitat": "terrestre",
+      "extremidades": "cuatro_patas"
+    }
+  },
+  {
+    "id": "ESP_007",
+    "nombre": "Gato doméstico",
+    "condiciones": {
+      "columna_vertebral": "sí",
+      "cubierta_corporal": "pelaje",
+      "temperatura": "homeotermo",
+      "alimentacion": "carnívoro",
+      "locomocion": "camina",
+      "tamaño": "pequeño",
+      "habitat": "terrestre",
+      "extremidades": "cuatro_patas"
+    }
+  },
+  {
+    "id": "ESP_008",
+    "nombre": "Lince",
+    "condiciones": {
+      "columna_vertebral": "sí",
+      "cubierta_corporal": "pelaje",
+      "temperatura": "homeotermo",
+      "alimentacion": "carnívoro",
+      "locomocion": "camina",
+      "tamaño": "mediano",
+      "habitat": "terrestre",
+      "extremidades": "cuatro_patas"
+    }
+  },
+  {
+    "id": "ESP_010",
+    "nombre": "Lobo gris",
+    "condiciones": {
+      "columna_vertebral": "sí",
+      "cubierta_corporal": "pelaje",
+      "temperatura": "homeotermo",
+      "alimentacion": "omnívoro",
+      "locomocion": "camina",
+      "tamaño": "mediano",
+      "habitat": "terrestre",
+      "extremidades": "cuatro_patas"
+    }
+  },
+  {
+    "id": "ESP_011",
+    "nombre": "Perro doméstico",
+    "condiciones": {
+      "columna_vertebral": "sí",
+      "cubierta_corporal": "pelaje",
+      "temperatura": "homeotermo",
+      "alimentacion": "omnívoro",
+      "locomocion": "camina",
+      "tamaño": "mediano",
+      "habitat": "terrestre",
+      "extremidades": "cuatro_patas"
+    }
+  },
+  {
+    "id": "ESP_012",
+    "nombre": "Zorro rojo",
+    "condiciones": {
+      "columna_vertebral": "sí",
+      "cubierta_corporal": "pelaje",
+      "temperatura": "homeotermo",
+      "alimentacion": "omnívoro",
+      "locomocion": "camina",
+      "tamaño": "pequeño",
+      "habitat": "terrestre",
+      "extremidades": "cuatro_patas"
+    }
+  },
+  {
+    "id": "ESP_013",
+    "nombre": "Coyote",
+    "condiciones": {
+      "columna_vertebral": "sí",
+      "cubierta_corporal": "pelaje",
+      "temperatura": "homeotermo",
+      "alimentacion": "omnívoro",
+      "locomocion": "camina",
+      "tamaño": "mediano",
+      "habitat": "terrestre",
+      "extremidades": "cuatro_patas"
+    }
+  },
+  {
+    "id": "ESP_015",
+    "nombre": "Oso pardo",
+    "condiciones": {
+      "columna_vertebral": "sí",
+      "cubierta_corporal": "pelaje",
+      "temperatura": "homeotermo",
+      "alimentacion": "omnívoro",
+      "locomocion": "camina",
+      "tamaño": "grande",
+      "habitat": "terrestre",
+      "extremidades": "cuatro_patas"
+    }
+  },
+  {
+    "id": "ESP_016",
+    "nombre": "Oso polar",
+    "condiciones": {
+      "columna_vertebral": "sí",
+      "cubierta_corporal": "pelaje",
+      "temperatura": "homeotermo",
+      "alimentacion": "carnívoro",
+      "locomocion": "camina",
+      "tamaño": "grande",
+      "habitat": "terrestre",
+      "extremidades": "cuatro_patas"
+    }
+  },
+  {
+    "id": "ESP_017",
+    "nombre": "Oso panda",
+    "condiciones": {
+      "columna_vertebral": "sí",
+      "cubierta_corporal": "pelaje",
+      "temperatura": "homeotermo",
+      "alimentacion": "herbívoro",
+      "locomocion": "camina",
+      "tamaño": "grande",
+      "habitat": "terrestre",
+      "extremidades": "cuatro_patas"
+    }
+  },
+  {
+    "id": "ESP_019",
+    "nombre": "Nutria",
+    "condiciones": {
+      "columna_vertebral": "sí",
+      "cubierta_corporal": "pelaje",
+      "temperatura": "homeotermo",
+      "alimentacion": "carnívoro",
+      "locomocion": "nada",
+      "tamaño": "pequeño",
+      "habitat": "anfibio",
+      "extremidades": "cuatro_patas"
+    }
+  },
+  {
+    "id": "ESP_020",
+    "nombre": "Comadreja",
+    "condiciones": {
+      "columna_vertebral": "sí",
+      "cubierta_corporal": "pelaje",
+      "temperatura": "homeotermo",
+      "alimentacion": "carnívoro",
+      "locomocion": "camina",
+      "tamaño": "pequeño",
+      "habitat": "terrestre",
+      "extremidades": "cuatro_patas"
+    }
+  },
+  {
+    "id": "ESP_022",
+    "nombre": "Delfín nariz de botella",
+    "condiciones": {
+      "columna_vertebral": "sí",
+      "cubierta_corporal": "pelaje",
+      "temperatura": "homeotermo",
+      "alimentacion": "carnívoro",
+      "locomocion": "nada",
+      "tamaño": "mediano",
+      "habitat": "acuático",
+      "extremidades": "aletas"
+    }
+  },
+  {
+    "id": "ESP_023",
+    "nombre": "Orca",
+    "condiciones": {
+      "columna_vertebral": "sí",
+      "cubierta_corporal": "pelaje",
+      "temperatura": "homeotermo",
+      "alimentacion": "carnívoro",
+      "locomocion": "nada",
+      "tamaño": "grande",
+      "habitat": "acuático",
+      "extremidades": "aletas"
+    }
+  },
+  {
+    "id": "ESP_024",
+    "nombre": "Ballena azul",
+    "condiciones": {
+      "columna_vertebral": "sí",
+      "cubierta_corporal": "pelaje",
+      "temperatura": "homeotermo",
+      "alimentacion": "filtrador",
+      "locomocion": "nada",
+      "tamaño": "muy_grande",
+      "habitat": "acuático",
+      "extremidades": "aletas"
+    }
+  },
+  {
+    "id": "ESP_025",
+    "nombre": "Ballena jorobada",
+    "condiciones": {
+      "columna_vertebral": "sí",
+      "cubierta_corporal": "pelaje",
+      "temperatura": "homeotermo",
+      "alimentacion": "filtrador",
+      "locomocion": "nada",
+      "tamaño": "muy_grande",
+      "habitat": "acuático",
+      "extremidades": "aletas"
+    }
+  },
+  {
+    "id": "ESP_027",
+    "nombre": "Murciélago vampiro",
+    "condiciones": {
+      "columna_vertebral": "sí",
+      "cubierta_corporal": "pelaje",
+      "temperatura": "homeotermo",
+      "alimentacion": "carnívoro",
+      "locomocion": "vuela",
+      "tamaño": "pequeño",
+      "habitat": "terrestre"
+    }
+  },
+  {
+    "id": "ESP_028",
+    "nombre": "Murciélago frugívoro",
+    "condiciones": {
+      "columna_vertebral": "sí",
+      "cubierta_corporal": "pelaje",
+      "temperatura": "homeotermo",
+      "alimentacion": "herbívoro",
+      "locomocion": "vuela",
+      "tamaño": "pequeño",
+      "habitat": "terrestre"
+    }
+  },
+  {
+    "id": "ESP_030",
+    "nombre": "Chimpancé",
+    "condiciones": {
+      "columna_vertebral": "sí",
+      "cubierta_corporal": "pelaje",
+      "temperatura": "homeotermo",
+      "alimentacion": "omnívoro",
+      "locomocion": "trepa",
+      "tamaño": "mediano",
+      "habitat": "terrestre",
+      "extremidades": "cuatro_patas"
+    }
+  },
+  {
+    "id": "ESP_031",
+    "nombre": "Gorila",
+    "condiciones": {
+      "columna_vertebral": "sí",
+      "cubierta_corporal": "pelaje",
+      "temperatura": "homeotermo",
+      "alimentacion": "herbívoro",
+      "locomocion": "trepa",
+      "tamaño": "grande",
+      "habitat": "terrestre",
+      "extremidades": "cuatro_patas"
+    }
+  },
+  {
+    "id": "ESP_032",
+    "nombre": "Orangután",
+    "condiciones": {
+      "columna_vertebral": "sí",
+      "cubierta_corporal": "pelaje",
+      "temperatura": "homeotermo",
+      "alimentacion": "omnívoro",
+      "locomocion": "trepa",
+      "tamaño": "mediano",
+      "habitat": "terrestre",
+      "extremidades": "cuatro_patas"
+    }
+  },
+  {
+    "id": "ESP_034",
+    "nombre": "Ratón doméstico",
+    "condiciones": {
+      "columna_vertebral": "sí",
+      "cubierta_corporal": "pelaje",
+      "temperatura": "homeotermo",
+      "alimentacion": "herbívoro",
+      "locomocion": "camina",
+      "tamaño": "pequeño",
+      "habitat": "terrestre",
+      "extremidades": "cuatro_patas"
+    }
+  },
+  {
+    "id": "ESP_035",
+    "nombre": "Rata común",
+    "condiciones": {
+      "columna_vertebral": "sí",
+      "cubierta_corporal": "pelaje",
+      "temperatura": "homeotermo",
+      "alimentacion": "omnívoro",
+      "locomocion": "camina",
+      "tamaño": "pequeño",
+      "habitat": "terrestre",
+      "extremidades": "cuatro_patas"
+    }
+  },
+  {
+    "id": "ESP_036",
+    "nombre": "Hámster",
+    "condiciones": {
+      "columna_vertebral": "sí",
+      "cubierta_corporal": "pelaje",
+      "temperatura": "homeotermo",
+      "alimentacion": "herbívoro",
+      "locomocion": "camina",
+      "tamaño": "pequeño",
+      "habitat": "terrestre",
+      "extremidades": "cuatro_patas"
+    }
+  },
+  {
+    "id": "ESP_037",
+    "nombre": "Capibara",
+    "condiciones": {
+      "columna_vertebral": "sí",
+      "cubierta_corporal": "pelaje",
+      "temperatura": "homeotermo",
+      "alimentacion": "herbívoro",
+      "locomocion": "nada",
+      "tamaño": "mediano",
+      "habitat": "anfibio",
+      "extremidades": "cuatro_patas"
+    }
+  },
+  {
+    "id": "ESP_038",
+    "nombre": "Castor",
+    "condiciones": {
+      "columna_vertebral": "sí",
+      "cubierta_corporal": "pelaje",
+      "temperatura": "homeotermo",
+      "alimentacion": "herbívoro",
+      "locomocion": "nada",
+      "tamaño": "mediano",
+      "habitat": "anfibio",
+      "extremidades": "cuatro_patas"
+    }
+  },
+  {
+    "id": "ESP_040",
+    "nombre": "Conejo",
+    "condiciones": {
+      "columna_vertebral": "sí",
+      "cubierta_corporal": "pelaje",
+      "temperatura": "homeotermo",
+      "alimentacion": "herbívoro",
+      "locomocion": "salta",
+      "tamaño": "pequeño",
+      "habitat": "terrestre",
+      "extremidades": "cuatro_patas"
+    }
+  },
+  {
+    "id": "ESP_041",
+    "nombre": "Liebre",
+    "condiciones": {
+      "columna_vertebral": "sí",
+      "cubierta_corporal": "pelaje",
+      "temperatura": "homeotermo",
+      "alimentacion": "herbívoro",
+      "locomocion": "salta",
+      "tamaño": "pequeño",
+      "habitat": "terrestre",
+      "extremidades": "cuatro_patas"
+    }
+  },
+  {
+    "id": "ESP_043",
+    "nombre": "Caballo",
+    "condiciones": {
+      "columna_vertebral": "sí",
+      "cubierta_corporal": "pelaje",
+      "temperatura": "homeotermo",
+      "alimentacion": "herbívoro",
+      "locomocion": "camina",
+      "tamaño": "grande",
+      "habitat": "terrestre",
+      "extremidades": "cuatro_patas"
+    }
+  },
+  {
+    "id": "ESP_044",
+    "nombre": "Cebra",
+    "condiciones": {
+      "columna_vertebral": "sí",
+      "cubierta_corporal": "pelaje",
+      "temperatura": "homeotermo",
+      "alimentacion": "herbívoro",
+      "locomocion": "camina",
+      "tamaño": "grande",
+      "habitat": "terrestre",
+      "extremidades": "cuatro_patas"
+    }
+  },
+  {
+    "id": "ESP_045",
+    "nombre": "Rinoceronte",
+    "condiciones": {
+      "columna_vertebral": "sí",
+      "cubierta_corporal": "pelaje",
+      "temperatura": "homeotermo",
+      "alimentacion": "herbívoro",
+      "locomocion": "camina",
+      "tamaño": "muy_grande",
+      "habitat": "terrestre",
+      "extremidades": "cuatro_patas"
+    }
+  },
+  {
+    "id": "ESP_047",
+    "nombre": "Elefante africano",
+    "condiciones": {
+      "columna_vertebral": "sí",
+      "cubierta_corporal": "pelaje",
+      "temperatura": "homeotermo",
+      "alimentacion": "herbívoro",
+      "locomocion": "camina",
+      "tamaño": "muy_grande",
+      "habitat": "terrestre",
+      "extremidades": "cuatro_patas"
+    }
+  },
+  {
+    "id": "ESP_048",
+    "nombre": "Elefante asiático",
+    "condiciones": {
+      "columna_vertebral": "sí",
+      "cubierta_corporal": "pelaje",
+      "temperatura": "homeotermo",
+      "alimentacion": "herbívoro",
+      "locomocion": "camina",
+      "tamaño": "muy_grande",
+      "habitat": "terrestre",
+      "extremidades": "cuatro_patas"
+    }
+  },
+  {
+    "id": "ESP_050",
+    "nombre": "Vaca",
+    "condiciones": {
+      "columna_vertebral": "sí",
+      "cubierta_corporal": "pelaje",
+      "temperatura": "homeotermo",
+      "alimentacion": "herbívoro",
+      "locomocion": "camina",
+      "tamaño": "grande",
+      "habitat": "terrestre",
+      "extremidades": "cuatro_patas",
+      "reproduccion": "vivíparo"
+    }
+  },
+  {
+    "id": "ESP_051",
+    "nombre": "Jirafa",
+    "condiciones": {
+      "columna_vertebral": "sí",
+      "cubierta_corporal": "pelaje",
+      "temperatura": "homeotermo",
+      "alimentacion": "herbívoro",
+      "locomocion": "camina",
+      "tamaño": "muy_grande",
+      "habitat": "terrestre",
+      "extremidades": "cuatro_patas"
+    }
+  },
+  {
+    "id": "ESP_052",
+    "nombre": "Ciervo",
+    "condiciones": {
+      "columna_vertebral": "sí",
+      "cubierta_corporal": "pelaje",
+      "temperatura": "homeotermo",
+      "alimentacion": "herbívoro",
+      "locomocion": "camina",
+      "tamaño": "mediano",
+      "habitat": "terrestre",
+      "extremidades": "cuatro_patas"
+    }
+  },
+  {
+    "id": "ESP_053",
+    "nombre": "Hipopótamo",
+    "condiciones": {
+      "columna_vertebral": "sí",
+      "cubierta_corporal": "pelaje",
+      "temperatura": "homeotermo",
+      "alimentacion": "herbívoro",
+      "locomocion": "nada",
+      "tamaño": "muy_grande",
+      "habitat": "anfibio",
+      "extremidades": "cuatro_patas"
+    }
+  },
+  {
+    "id": "ESP_054",
+    "nombre": "Cerdo",
+    "condiciones": {
+      "columna_vertebral": "sí",
+      "cubierta_corporal": "pelaje",
+      "temperatura": "homeotermo",
+      "alimentacion": "omnívoro",
+      "locomocion": "camina",
+      "tamaño": "mediano",
+      "habitat": "terrestre",
+      "extremidades": "cuatro_patas",
+      "reproduccion": "vivíparo"
+    }
+  },
+  {
+    "id": "ESP_056",
+    "nombre": "Foca",
+    "condiciones": {
+      "columna_vertebral": "sí",
+      "cubierta_corporal": "pelaje",
+      "temperatura": "homeotermo",
+      "alimentacion": "carnívoro",
+      "locomocion": "nada",
+      "tamaño": "mediano",
+      "habitat": "anfibio"
+    }
+  },
+  {
+    "id": "ESP_057",
+    "nombre": "León marino",
+    "condiciones": {
+      "columna_vertebral": "sí",
+      "cubierta_corporal": "pelaje",
+      "temperatura": "homeotermo",
+      "alimentacion": "carnívoro",
+      "locomocion": "nada",
+      "tamaño": "grande",
+      "habitat": "anfibio"
+    }
+  },
+  {
+    "id": "ESP_059",
+    "nombre": "Ornitorrinco",
+    "condiciones": {
+      "columna_vertebral": "sí",
+      "cubierta_corporal": "pelaje",
+      "temperatura": "homeotermo",
+      "reproduccion": "ovíparo",
+      "locomocion": "nada",
+      "tamaño": "pequeño",
+      "habitat": "anfibio",
+      "extremidades": "cuatro_patas"
+    }
+  },
+  {
+    "id": "ESP_060",
+    "nombre": "Águila calva",
+    "condiciones": {
+      "columna_vertebral": "sí",
+      "cubierta_corporal": "plumas",
+      "temperatura": "homeotermo",
+      "alimentacion": "carnívoro",
+      "locomocion": "vuela",
+      "tamaño": "grande",
+      "extremidades": "dos_patas"
+    }
+  },
+  {
+    "id": "ESP_061",
+    "nombre": "Águila real",
+    "condiciones": {
+      "columna_vertebral": "sí",
+      "cubierta_corporal": "plumas",
+      "temperatura": "homeotermo",
+      "alimentacion": "carnívoro",
+      "locomocion": "vuela",
+      "tamaño": "grande",
+      "extremidades": "dos_patas"
+    }
+  },
+  {
+    "id": "ESP_062",
+    "nombre": "Cóndor de los Andes",
+    "condiciones": {
+      "columna_vertebral": "sí",
+      "cubierta_corporal": "plumas",
+      "temperatura": "homeotermo",
+      "alimentacion": "carnívoro",
+      "locomocion": "vuela",
+      "tamaño": "muy_grande",
+      "extremidades": "dos_patas"
+    }
+  },
+  {
+    "id": "ESP_063",
+    "nombre": "Buitre",
+    "condiciones": {
+      "columna_vertebral": "sí",
+      "cubierta_corporal": "plumas",
+      "temperatura": "homeotermo",
+      "alimentacion": "carnívoro",
+      "locomocion": "vuela",
+      "tamaño": "grande",
+      "extremidades": "dos_patas"
+    }
+  },
+  {
+    "id": "ESP_064",
+    "nombre": "Halcón peregrino",
+    "condiciones": {
+      "columna_vertebral": "sí",
+      "cubierta_corporal": "plumas",
+      "temperatura": "homeotermo",
+      "alimentacion": "carnívoro",
+      "locomocion": "vuela",
+      "tamaño": "mediano",
+      "extremidades": "dos_patas"
+    }
+  },
+  {
+    "id": "ESP_065",
+    "nombre": "Búho real",
+    "condiciones": {
+      "columna_vertebral": "sí",
+      "cubierta_corporal": "plumas",
+      "temperatura": "homeotermo",
+      "alimentacion": "carnívoro",
+      "locomocion": "vuela",
+      "tamaño": "mediano",
+      "extremidades": "dos_patas"
+    }
+  },
+  {
+    "id": "ESP_066",
+    "nombre": "Lechuza",
+    "condiciones": {
+      "columna_vertebral": "sí",
+      "cubierta_corporal": "plumas",
+      "temperatura": "homeotermo",
+      "alimentacion": "carnívoro",
+      "locomocion": "vuela",
+      "tamaño": "pequeño",
+      "extremidades": "dos_patas"
+    }
+  },
+  {
+    "id": "ESP_068",
+    "nombre": "Gorrión",
+    "condiciones": {
+      "columna_vertebral": "sí",
+      "cubierta_corporal": "plumas",
+      "temperatura": "homeotermo",
+      "alimentacion": "omnívoro",
+      "locomocion": "vuela",
+      "tamaño": "pequeño",
+      "extremidades": "dos_patas"
+    }
+  },
+  {
+    "id": "ESP_069",
+    "nombre": "Canario",
+    "condiciones": {
+      "columna_vertebral": "sí",
+      "cubierta_corporal": "plumas",
+      "temperatura": "homeotermo",
+      "alimentacion": "herbívoro",
+      "locomocion": "vuela",
+      "tamaño": "pequeño",
+      "extremidades": "dos_patas"
+    }
+  },
+  {
+    "id": "ESP_070",
+    "nombre": "Cuervo",
+    "condiciones": {
+      "columna_vertebral": "sí",
+      "cubierta_corporal": "plumas",
+      "temperatura": "homeotermo",
+      "alimentacion": "omnívoro",
+      "locomocion": "vuela",
+      "tamaño": "mediano",
+      "extremidades": "dos_patas"
+    }
+  },
+  {
+    "id": "ESP_071",
+    "nombre": "Colibrí",
+    "condiciones": {
+      "columna_vertebral": "sí",
+      "cubierta_corporal": "plumas",
+      "temperatura": "homeotermo",
+      "alimentacion": "herbívoro",
+      "locomocion": "vuela",
+      "tamaño": "pequeño",
+      "extremidades": "dos_patas"
+    }
+  },
+  {
+    "id": "ESP_073",
+    "nombre": "Guacamayo",
+    "condiciones": {
+      "columna_vertebral": "sí",
+      "cubierta_corporal": "plumas",
+      "temperatura": "homeotermo",
+      "alimentacion": "herbívoro",
+      "locomocion": "vuela",
+      "tamaño": "mediano",
+      "extremidades": "dos_patas"
+    }
+  },
+  {
+    "id": "ESP_074",
+    "nombre": "Cacatúa",
+    "condiciones": {
+      "columna_vertebral": "sí",
+      "cubierta_corporal": "plumas",
+      "temperatura": "homeotermo",
+      "alimentacion": "herbívoro",
+      "locomocion": "vuela",
+      "tamaño": "mediano",
+      "extremidades": "dos_patas"
+    }
+  },
+  {
+    "id": "ESP_075",
+    "nombre": "Periquito",
+    "condiciones": {
+      "columna_vertebral": "sí",
+      "cubierta_corporal": "plumas",
+      "temperatura": "homeotermo",
+      "alimentacion": "herbívoro",
+      "locomocion": "vuela",
+      "tamaño": "pequeño",
+      "extremidades": "dos_patas"
+    }
+  },
+  {
+    "id": "ESP_077",
+    "nombre": "Pingüino emperador",
+    "condiciones": {
+      "columna_vertebral": "sí",
+      "cubierta_corporal": "plumas",
+      "temperatura": "homeotermo",
+      "alimentacion": "carnívoro",
+      "locomocion": "nada",
+      "tamaño": "grande",
+      "habitat": "acuático",
+      "extremidades": "aletas"
+    }
+  },
+  {
+    "id": "ESP_078",
+    "nombre": "Avestruz",
+    "condiciones": {
+      "columna_vertebral": "sí",
+      "cubierta_corporal": "plumas",
+      "temperatura": "homeotermo",
+      "alimentacion": "omnívoro",
+      "locomocion": "camina",
+      "tamaño": "muy_grande",
+      "extremidades": "dos_patas"
+    }
+  },
+  {
+    "id": "ESP_079",
+    "nombre": "Pato",
+    "condiciones": {
+      "columna_vertebral": "sí",
+      "cubierta_corporal": "plumas",
+      "temperatura": "homeotermo",
+      "alimentacion": "omnívoro",
+      "locomocion": "nada",
+      "tamaño": "pequeño",
+      "habitat": "anfibio"
+    }
+  },
+  {
+    "id": "ESP_080",
+    "nombre": "Cisne",
+    "condiciones": {
+      "columna_vertebral": "sí",
+      "cubierta_corporal": "plumas",
+      "temperatura": "homeotermo",
+      "alimentacion": "herbívoro",
+      "locomocion": "nada",
+      "tamaño": "mediano",
+      "habitat": "anfibio"
+    }
+  },
+  {
+    "id": "ESP_081",
+    "nombre": "Flamenco",
+    "condiciones": {
+      "columna_vertebral": "sí",
+      "cubierta_corporal": "plumas",
+      "temperatura": "homeotermo",
+      "alimentacion": "omnívoro",
+      "locomocion": "camina",
+      "tamaño": "mediano",
+      "habitat": "anfibio",
+      "extremidades": "dos_patas"
+    }
+  },
+  {
+    "id": "ESP_082",
+    "nombre": "Tucán",
+    "condiciones": {
+      "columna_vertebral": "sí",
+      "cubierta_corporal": "plumas",
+      "temperatura": "homeotermo",
+      "alimentacion": "omnívoro",
+      "locomocion": "vuela",
+      "tamaño": "mediano",
+      "extremidades": "dos_patas",
+      "habitat": "terrestre"
+    }
+  },
+  {
+    "id": "ESP_083",
+    "nombre": "Pelícano",
+    "condiciones": {
+      "columna_vertebral": "sí",
+      "cubierta_corporal": "plumas",
+      "temperatura": "homeotermo",
+      "alimentacion": "carnívoro",
+      "locomocion": "vuela",
+      "tamaño": "grande",
+      "habitat": "anfibio",
+      "extremidades": "dos_patas"
+    }
+  },
+  {
+    "id": "ESP_085",
+    "nombre": "Cocodrilo del Nilo",
+    "condiciones": {
+      "columna_vertebral": "sí",
+      "cubierta_corporal": "escamas",
+      "temperatura": "poiquilotermo",
+      "respiracion": "pulmonar",
+      "reproduccion": "ovíparo",
+      "habitat": "anfibio",
+      "tamaño": "grande",
+      "extremidades": "cuatro_patas",
+      "alimentacion": "carnívoro"
+    }
+  },
+  {
+    "id": "ESP_086",
+    "nombre": "Caimán",
+    "condiciones": {
+      "columna_vertebral": "sí",
+      "cubierta_corporal": "escamas",
+      "temperatura": "poiquilotermo",
+      "respiracion": "pulmonar",
+      "reproduccion": "ovíparo",
+      "habitat": "anfibio",
+      "tamaño": "grande",
+      "extremidades": "cuatro_patas",
+      "alimentacion": "carnívoro"
+    }
+  },
+  {
+    "id": "ESP_087",
+    "nombre": "Iguana",
+    "condiciones": {
+      "columna_vertebral": "sí",
+      "cubierta_corporal": "escamas",
+      "temperatura": "poiquilotermo",
+      "respiracion": "pulmonar",
+      "reproduccion": "ovíparo",
+      "habitat": "terrestre",
+      "extremidades": "cuatro_patas",
+      "locomocion": "repta",
+      "tamaño": "mediano"
+    }
+  },
+  {
+    "id": "ESP_088",
+    "nombre": "Camaleón",
+    "condiciones": {
+      "columna_vertebral": "sí",
+      "cubierta_corporal": "escamas",
+      "temperatura": "poiquilotermo",
+      "respiracion": "pulmonar",
+      "reproduccion": "ovíparo",
+      "habitat": "terrestre",
+      "extremidades": "cuatro_patas",
+      "locomocion": "repta",
+      "tamaño": "pequeño"
+    }
+  },
+  {
+    "id": "ESP_089",
+    "nombre": "Gecko",
+    "condiciones": {
+      "columna_vertebral": "sí",
+      "cubierta_corporal": "escamas",
+      "temperatura": "poiquilotermo",
+      "respiracion": "pulmonar",
+      "reproduccion": "ovíparo",
+      "habitat": "terrestre",
+      "extremidades": "cuatro_patas",
+      "locomocion": "repta",
+      "tamaño": "pequeño"
+    }
+  },
+  {
+    "id": "ESP_090",
+    "nombre": "Dragón de Komodo",
+    "condiciones": {
+      "columna_vertebral": "sí",
+      "cubierta_corporal": "escamas",
+      "temperatura": "poiquilotermo",
+      "respiracion": "pulmonar",
+      "reproduccion": "ovíparo",
+      "habitat": "terrestre",
+      "extremidades": "cuatro_patas",
+      "locomocion": "repta",
+      "tamaño": "grande"
+    }
+  },
+  {
+    "id": "ESP_091",
+    "nombre": "Cobra real",
+    "condiciones": {
+      "columna_vertebral": "sí",
+      "cubierta_corporal": "escamas",
+      "temperatura": "poiquilotermo",
+      "respiracion": "pulmonar",
+      "reproduccion": "ovíparo",
+      "extremidades": "ninguna",
+      "locomocion": "repta",
+      "veneno": "sí",
+      "tamaño": "grande"
+    }
+  },
+  {
+    "id": "ESP_092",
+    "nombre": "Víbora de cascabel",
+    "condiciones": {
+      "columna_vertebral": "sí",
+      "cubierta_corporal": "escamas",
+      "temperatura": "poiquilotermo",
+      "respiracion": "pulmonar",
+      "reproduccion": "ovíparo",
+      "extremidades": "ninguna",
+      "locomocion": "repta",
+      "veneno": "sí",
+      "tamaño": "mediano"
+    }
+  },
+  {
+    "id": "ESP_093",
+    "nombre": "Pitón reticulada",
+    "condiciones": {
+      "columna_vertebral": "sí",
+      "cubierta_corporal": "escamas",
+      "temperatura": "poiquilotermo",
+      "respiracion": "pulmonar",
+      "reproduccion": "ovíparo",
+      "extremidades": "ninguna",
+      "locomocion": "repta",
+      "veneno": "no",
+      "tamaño": "grande"
+    }
+  },
+  {
+    "id": "ESP_094",
+    "nombre": "Anaconda",
+    "condiciones": {
+      "columna_vertebral": "sí",
+      "cubierta_corporal": "escamas",
+      "temperatura": "poiquilotermo",
+      "respiracion": "pulmonar",
+      "reproduccion": "ovíparo",
+      "extremidades": "ninguna",
+      "locomocion": "repta",
+      "veneno": "no",
+      "tamaño": "muy_grande"
+    }
+  },
+  {
+    "id": "ESP_095",
+    "nombre": "Tortuga marina",
+    "condiciones": {
+      "columna_vertebral": "sí",
+      "cubierta_corporal": "escamas",
+      "temperatura": "poiquilotermo",
+      "respiracion": "pulmonar",
+      "reproduccion": "ovíparo",
+      "cubierta_adicional": "caparazón",
+      "habitat": "acuático",
+      "locomocion": "nada"
+    }
+  },
+  {
+    "id": "ESP_096",
+    "nombre": "Tortuga terrestre",
+    "condiciones": {
+      "columna_vertebral": "sí",
+      "cubierta_corporal": "escamas",
+      "temperatura": "poiquilotermo",
+      "respiracion": "pulmonar",
+      "reproduccion": "ovíparo",
+      "cubierta_adicional": "caparazón",
+      "habitat": "terrestre",
+      "locomocion": "camina"
+    }
+  },
+  {
+    "id": "ESP_098",
+    "nombre": "Rana común",
+    "condiciones": {
+      "columna_vertebral": "sí",
+      "cubierta_corporal": "piel_desnuda",
+      "temperatura": "poiquilotermo",
+      "metamorfosis": "sí",
+      "extremidades": "cuatro_patas",
+      "locomocion": "salta",
+      "cola": "no",
+      "habitat": "anfibio"
+    }
+  },
+  {
+    "id": "ESP_099",
+    "nombre": "Rana toro",
+    "condiciones": {
+      "columna_vertebral": "sí",
+      "cubierta_corporal": "piel_desnuda",
+      "temperatura": "poiquilotermo",
+      "metamorfosis": "sí",
+      "extremidades": "cuatro_patas",
+      "locomocion": "salta",
+      "cola": "no",
+      "habitat": "anfibio",
+      "tamaño": "mediano"
+    }
+  },
+  {
+    "id": "ESP_100",
+    "nombre": "Rana dardo venenosa",
+    "condiciones": {
+      "columna_vertebral": "sí",
+      "cubierta_corporal": "piel_desnuda",
+      "temperatura": "poiquilotermo",
+      "metamorfosis": "sí",
+      "extremidades": "cuatro_patas",
+      "locomocion": "salta",
+      "cola": "no",
+      "veneno": "sí",
+      "tamaño": "pequeño"
+    }
+  },
+  {
+    "id": "ESP_101",
+    "nombre": "Sapo común",
+    "condiciones": {
+      "columna_vertebral": "sí",
+      "cubierta_corporal": "piel_desnuda",
+      "temperatura": "poiquilotermo",
+      "metamorfosis": "sí",
+      "extremidades": "cuatro_patas",
+      "locomocion": "salta",
+      "cola": "no",
+      "habitat": "terrestre"
+    }
+  },
+  {
+    "id": "ESP_102",
+    "nombre": "Salamandra",
+    "condiciones": {
+      "columna_vertebral": "sí",
+      "cubierta_corporal": "piel_desnuda",
+      "temperatura": "poiquilotermo",
+      "metamorfosis": "sí",
+      "extremidades": "cuatro_patas",
+      "cola": "sí",
+      "habitat": "terrestre"
+    }
+  },
+  {
+    "id": "ESP_103",
+    "nombre": "Axolotl",
+    "condiciones": {
+      "columna_vertebral": "sí",
+      "cubierta_corporal": "piel_desnuda",
+      "temperatura": "poiquilotermo",
+      "metamorfosis": "sí",
+      "extremidades": "cuatro_patas",
+      "cola": "sí",
+      "habitat": "acuático"
+    }
+  },
+  {
+    "id": "ESP_105",
+    "nombre": "Salmón",
+    "condiciones": {
+      "columna_vertebral": "sí",
+      "cubierta_corporal": "escamas",
+      "temperatura": "poiquilotermo",
+      "respiracion": "branquial",
+      "habitat": "acuático",
+      "extremidades": "aletas",
+      "ambiente_acuatico": "agua_dulce"
+    }
+  },
+  {
+    "id": "ESP_106",
+    "nombre": "Trucha",
+    "condiciones": {
+      "columna_vertebral": "sí",
+      "cubierta_corporal": "escamas",
+      "temperatura": "poiquilotermo",
+      "respiracion": "branquial",
+      "habitat": "acuático",
+      "extremidades": "aletas",
+      "ambiente_acuatico": "agua_dulce"
+    }
+  },
+  {
+    "id": "ESP_107",
+    "nombre": "Atún",
+    "condiciones": {
+      "columna_vertebral": "sí",
+      "cubierta_corporal": "escamas",
+      "temperatura": "poiquilotermo",
+      "respiracion": "branquial",
+      "habitat": "acuático",
+      "extremidades": "aletas",
+      "ambiente_acuatico": "marino",
+      "alimentacion": "carnívoro"
+    }
+  },
+  {
+    "id": "ESP_108",
+    "nombre": "Tiburón blanco",
+    "condiciones": {
+      "columna_vertebral": "sí",
+      "cubierta_corporal": "piel_desnuda",
+      "temperatura": "poiquilotermo",
+      "respiracion": "branquial",
+      "habitat": "acuático",
+      "extremidades": "aletas",
+      "ambiente_acuatico": "marino",
+      "alimentacion": "carnívoro",
+      "tamaño": "grande"
+    }
+  },
+  {
+    "id": "ESP_109",
+    "nombre": "Tiburón martillo",
+    "condiciones": {
+      "columna_vertebral": "sí",
+      "cubierta_corporal": "piel_desnuda",
+      "temperatura": "poiquilotermo",
+      "respiracion": "branquial",
+      "habitat": "acuático",
+      "extremidades": "aletas",
+      "ambiente_acuatico": "marino",
+      "alimentacion": "carnívoro",
+      "tamaño": "mediano"
+    }
+  },
+  {
+    "id": "ESP_110",
+    "nombre": "Pez payaso",
+    "condiciones": {
+      "columna_vertebral": "sí",
+      "cubierta_corporal": "escamas",
+      "temperatura": "poiquilotermo",
+      "respiracion": "branquial",
+      "habitat": "acuático",
+      "extremidades": "aletas",
+      "ambiente_acuatico": "marino",
+      "tamaño": "pequeño"
+    }
+  },
+  {
+    "id": "ESP_111",
+    "nombre": "Pez globo",
+    "condiciones": {
+      "columna_vertebral": "sí",
+      "cubierta_corporal": "escamas",
+      "temperatura": "poiquilotermo",
+      "respiracion": "branquial",
+      "habitat": "acuático",
+      "extremidades": "aletas",
+      "ambiente_acuatico": "marino",
+      "veneno": "sí",
+      "tamaño": "pequeño"
+    }
+  },
+  {
+    "id": "ESP_112",
+    "nombre": "Mantarraya",
+    "condiciones": {
+      "columna_vertebral": "sí",
+      "cubierta_corporal": "piel_desnuda",
+      "temperatura": "poiquilotermo",
+      "respiracion": "branquial",
+      "habitat": "acuático",
+      "extremidades": "aletas",
+      "ambiente_acuatico": "marino",
+      "tamaño": "grande",
+      "alimentacion": "filtrador"
+    }
+  },
+  {
+    "id": "ESP_113",
+    "nombre": "Piraña",
+    "condiciones": {
+      "columna_vertebral": "sí",
+      "cubierta_corporal": "escamas",
+      "temperatura": "poiquilotermo",
+      "respiracion": "branquial",
+      "habitat": "acuático",
+      "extremidades": "aletas",
+      "ambiente_acuatico": "agua_dulce",
+      "alimentacion": "carnívoro",
+      "tamaño": "pequeño"
+    }
+  },
+  {
+    "id": "ESP_115",
+    "nombre": "Mariposa monarca",
+    "condiciones": {
+      "columna_vertebral": "no",
+      "cubierta_corporal": "exoesqueleto",
+      "extremidades": "seis_patas",
+      "antenas": "sí",
+      "locomocion": "vuela",
+      "metamorfosis": "sí",
+      "alimentacion": "herbívoro",
+      "habitat": "terrestre",
+      "tamaño": "pequeño"
+    }
+  },
+  {
+    "id": "ESP_116",
+    "nombre": "Mariposa morpho",
+    "condiciones": {
+      "columna_vertebral": "no",
+      "cubierta_corporal": "exoesqueleto",
+      "extremidades": "seis_patas",
+      "antenas": "sí",
+      "locomocion": "vuela",
+      "metamorfosis": "sí",
+      "alimentacion": "herbívoro",
+      "habitat": "terrestre",
+      "tamaño": "pequeño"
+    }
+  },
+  {
+    "id": "ESP_117",
+    "nombre": "Abeja melífera",
+    "condiciones": {
+      "columna_vertebral": "no",
+      "cubierta_corporal": "exoesqueleto",
+      "extremidades": "seis_patas",
+      "antenas": "sí",
+      "locomocion": "vuela",
+      "metamorfosis": "sí",
+      "alimentacion": "omnívoro",
+      "habitat": "terrestre",
+      "tamaño": "pequeño"
+    }
+  },
+  {
+    "id": "ESP_118",
+    "nombre": "Avispa",
+    "condiciones": {
+      "columna_vertebral": "no",
+      "cubierta_corporal": "exoesqueleto",
+      "extremidades": "seis_patas",
+      "antenas": "sí",
+      "locomocion": "vuela",
+      "metamorfosis": "sí",
+      "alimentacion": "omnívoro",
+      "habitat": "terrestre",
+      "veneno": "sí",
+      "tamaño": "pequeño"
+    }
+  },
+  {
+    "id": "ESP_119",
+    "nombre": "Hormiga cortadora",
+    "condiciones": {
+      "columna_vertebral": "no",
+      "cubierta_corporal": "exoesqueleto",
+      "extremidades": "seis_patas",
+      "antenas": "sí",
+      "locomocion": "camina",
+      "alimentacion": "omnívoro",
+      "habitat": "terrestre",
+      "tamaño": "pequeño",
+      "metamorfosis": "sí"
+    }
+  },
+  {
+    "id": "ESP_120",
+    "nombre": "Escarabajo rinoceronte",
+    "condiciones": {
+      "columna_vertebral": "no",
+      "cubierta_corporal": "exoesqueleto",
+      "extremidades": "seis_patas",
+      "antenas": "sí",
+      "locomocion": "camina",
+      "cubierta_adicional": "élitros",
+      "habitat": "terrestre",
+      "tamaño": "pequeño"
+    }
+  },
+  {
+    "id": "ESP_121",
+    "nombre": "Mariquita",
+    "condiciones": {
+      "columna_vertebral": "no",
+      "cubierta_corporal": "exoesqueleto",
+      "extremidades": "seis_patas",
+      "antenas": "sí",
+      "locomocion": "vuela",
+      "cubierta_adicional": "élitros",
+      "tamaño": "pequeño",
+      "habitat": "terrestre"
+    }
+  },
+  {
+    "id": "ESP_122",
+    "nombre": "Libélula",
+    "condiciones": {
+      "columna_vertebral": "no",
+      "cubierta_corporal": "exoesqueleto",
+      "extremidades": "seis_patas",
+      "antenas": "sí",
+      "locomocion": "vuela",
+      "alimentacion": "carnívoro",
+      "habitat": "terrestre",
+      "tamaño": "pequeño"
+    }
+  },
+  {
+    "id": "ESP_123",
+    "nombre": "Saltamontes",
+    "condiciones": {
+      "columna_vertebral": "no",
+      "cubierta_corporal": "exoesqueleto",
+      "extremidades": "seis_patas",
+      "antenas": "sí",
+      "locomocion": "salta",
+      "alimentacion": "herbívoro",
+      "habitat": "terrestre",
+      "tamaño": "pequeño"
+    }
+  },
+  {
+    "id": "ESP_124",
+    "nombre": "Grillo",
+    "condiciones": {
+      "columna_vertebral": "no",
+      "cubierta_corporal": "exoesqueleto",
+      "extremidades": "seis_patas",
+      "antenas": "sí",
+      "locomocion": "salta",
+      "alimentacion": "omnívoro",
+      "habitat": "terrestre",
+      "tamaño": "pequeño"
+    }
+  },
+  {
+    "id": "ESP_125",
+    "nombre": "Cucaracha",
+    "condiciones": {
+      "columna_vertebral": "no",
+      "cubierta_corporal": "exoesqueleto",
+      "extremidades": "seis_patas",
+      "antenas": "sí",
+      "locomocion": "camina",
+      "alimentacion": "omnívoro",
+      "habitat": "terrestre",
+      "metamorfosis": "no",
+      "tamaño": "pequeño"
+    }
+  },
+  {
+    "id": "ESP_126",
+    "nombre": "Mantis religiosa",
+    "condiciones": {
+      "columna_vertebral": "no",
+      "cubierta_corporal": "exoesqueleto",
+      "extremidades": "seis_patas",
+      "antenas": "sí",
+      "alimentacion": "carnívoro",
+      "habitat": "terrestre",
+      "tamaño": "pequeño",
+      "locomocion": "camina"
+    }
+  },
+  {
+    "id": "ESP_127",
+    "nombre": "Mosquito",
+    "condiciones": {
+      "columna_vertebral": "no",
+      "cubierta_corporal": "exoesqueleto",
+      "extremidades": "seis_patas",
+      "antenas": "sí",
+      "locomocion": "vuela",
+      "alimentacion": "carnívoro",
+      "habitat": "terrestre",
+      "tamaño": "pequeño",
+      "metamorfosis": "sí"
+    }
+  },
+  {
+    "id": "ESP_128",
+    "nombre": "Mosca doméstica",
+    "condiciones": {
+      "columna_vertebral": "no",
+      "cubierta_corporal": "exoesqueleto",
+      "extremidades": "seis_patas",
+      "antenas": "sí",
+      "locomocion": "vuela",
+      "alimentacion": "omnívoro",
+      "habitat": "terrestre",
+      "tamaño": "pequeño",
+      "metamorfosis": "sí"
+    }
+  },
+  {
+    "id": "ESP_130",
+    "nombre": "Tarántula",
+    "condiciones": {
+      "columna_vertebral": "no",
+      "cubierta_corporal": "exoesqueleto",
+      "extremidades": "ocho_patas",
+      "antenas": "no",
+      "alimentacion": "carnívoro",
+      "habitat": "terrestre",
+      "produce_seda": "sí",
+      "tamaño": "mediano"
+    }
+  },
+  {
+    "id": "ESP_131",
+    "nombre": "Viuda negra",
+    "condiciones": {
+      "columna_vertebral": "no",
+      "cubierta_corporal": "exoesqueleto",
+      "extremidades": "ocho_patas",
+      "antenas": "no",
+      "alimentacion": "carnívoro",
+      "habitat": "terrestre",
+      "produce_seda": "sí",
+      "veneno": "sí",
+      "tamaño": "pequeño"
+    }
+  },
+  {
+    "id": "ESP_132",
+    "nombre": "Araña de jardín",
+    "condiciones": {
+      "columna_vertebral": "no",
+      "cubierta_corporal": "exoesqueleto",
+      "extremidades": "ocho_patas",
+      "antenas": "no",
+      "alimentacion": "carnívoro",
+      "habitat": "terrestre",
+      "produce_seda": "sí",
+      "tamaño": "pequeño"
+    }
+  },
+  {
+    "id": "ESP_133",
+    "nombre": "Escorpión emperador",
+    "condiciones": {
+      "columna_vertebral": "no",
+      "cubierta_corporal": "exoesqueleto",
+      "extremidades": "ocho_patas",
+      "antenas": "no",
+      "alimentacion": "carnívoro",
+      "cola": "sí",
+      "veneno": "sí",
+      "habitat": "terrestre",
+      "tamaño": "mediano"
+    }
+  },
+  {
+    "id": "ESP_134",
+    "nombre": "Alacrán",
+    "condiciones": {
+      "columna_vertebral": "no",
+      "cubierta_corporal": "exoesqueleto",
+      "extremidades": "ocho_patas",
+      "antenas": "no",
+      "alimentacion": "carnívoro",
+      "cola": "sí",
+      "veneno": "sí",
+      "habitat": "terrestre",
+      "tamaño": "pequeño"
+    }
+  },
+  {
+    "id": "ESP_135",
+    "nombre": "Garrapata",
+    "condiciones": {
+      "columna_vertebral": "no",
+      "cubierta_corporal": "exoesqueleto",
+      "extremidades": "ocho_patas",
+      "antenas": "no",
+      "alimentacion": "carnívoro",
+      "habitat": "terrestre",
+      "tamaño": "pequeño",
+      "cola": "no"
+    }
+  },
+  {
+    "id": "ESP_137",
+    "nombre": "Cangrejo",
+    "condiciones": {
+      "columna_vertebral": "no",
+      "cubierta_corporal": "exoesqueleto",
+      "extremidades": "diez_o_más_patas",
+      "antenas": "sí",
+      "habitat": "acuático",
+      "tamaño": "pequeño"
+    }
+  },
+  {
+    "id": "ESP_138",
+    "nombre": "Langosta",
+    "condiciones": {
+      "columna_vertebral": "no",
+      "cubierta_corporal": "exoesqueleto",
+      "extremidades": "diez_o_más_patas",
+      "antenas": "sí",
+      "habitat": "acuático",
+      "tamaño": "mediano"
+    }
+  },
+  {
+    "id": "ESP_139",
+    "nombre": "Camarón",
+    "condiciones": {
+      "columna_vertebral": "no",
+      "cubierta_corporal": "exoesqueleto",
+      "extremidades": "diez_o_más_patas",
+      "antenas": "sí",
+      "habitat": "acuático",
+      "tamaño": "pequeño",
+      "alimentacion": "omnívoro"
+    }
+  },
+  {
+    "id": "ESP_140",
+    "nombre": "Pulpo común",
+    "condiciones": {
+      "columna_vertebral": "no",
+      "extremidades": "tentáculos",
+      "habitat": "acuático",
+      "cubierta_corporal": "ninguna",
+      "tamaño": "mediano",
+      "alimentacion": "carnívoro"
+    }
+  },
+  {
+    "id": "ESP_141",
+    "nombre": "Calamar gigante",
+    "condiciones": {
+      "columna_vertebral": "no",
+      "extremidades": "tentáculos",
+      "habitat": "acuático",
+      "cubierta_corporal": "ninguna",
+      "tamaño": "muy_grande",
+      "alimentacion": "carnívoro"
+    }
+  },
+  {
+    "id": "ESP_142",
+    "nombre": "Caracol",
+    "condiciones": {
+      "columna_vertebral": "no",
+      "cubierta_corporal": "concha",
+      "extremidades": "ninguna",
+      "locomocion": "repta",
+      "habitat": "terrestre",
+      "tamaño": "pequeño"
+    }
+  },
+  {
+    "id": "ESP_143",
+    "nombre": "Babosa",
+    "condiciones": {
+      "columna_vertebral": "no",
+      "cubierta_corporal": "ninguna",
+      "extremidades": "ninguna",
+      "locomocion": "repta",
+      "habitat": "terrestre",
+      "tamaño": "pequeño"
+    }
+  },
+  {
+    "id": "ESP_145",
+    "nombre": "Ciempiés",
+    "condiciones": {
+      "columna_vertebral": "no",
+      "cubierta_corporal": "exoesqueleto",
+      "extremidades": "muchas_patas",
+      "antenas": "sí",
+      "habitat": "terrestre",
+      "alimentacion": "carnívoro",
+      "tamaño": "pequeño"
+    }
+  },
+  {
+    "id": "ESP_146",
+    "nombre": "Milpiés",
+    "condiciones": {
+      "columna_vertebral": "no",
+      "cubierta_corporal": "exoesqueleto",
+      "extremidades": "muchas_patas",
+      "antenas": "sí",
+      "habitat": "terrestre",
+      "alimentacion": "herbívoro",
+      "tamaño": "pequeño"
+    }
+  }
+]
