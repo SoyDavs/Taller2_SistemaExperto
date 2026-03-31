@@ -4,7 +4,7 @@
 \usepackage{listings}
 \usepackage{url}
 \usepackage{longtable}
-\usepackage{appendix}
+
 \usepackage{xcolor}
 \usepackage{float}
 \renewcommand{\refname}{References}
@@ -90,24 +90,59 @@ En cuanto a herramientas prácticas, existen cosas como RecGen \cite{recgen2025}
 La metodología adoptada para el desarrollo de este sistema experto se estructura en tres fases fundamentales: la construcción de la base de conocimiento estructurada, la implementación del motor de inferencia lógico y el desarrollo de la interfaz de interacción empírica.
 
 \subsection{\textbf{Knowledge Representation}}
-El núcleo epistemológico del sistema reside en su base de conocimiento, la cual fue modelada utilizando un paradigma declarativo fundamentado en reglas de producción del tipo antecedente-consecuente (SI-ENTONCES). La información biológica empírica fue parametrizada en variables discretas (por ejemplo: posee plumas, dieta carnívora, pone huevos), las cuales construyen jerárquicamente la ruta clasificatoria desde características fenotípicas amplias hacia clasificaciones taxonómicas específicas como clase, orden y familia. 
+El núcleo del sistema reside en su base de conocimiento, la cual fue modelada utilizando un paradigma declarativo fundamentado en reglas formales del tipo SI-ENTONCES. La información empírica proporcionativa se representó como variables discretas que, al interconectarse, construyen jerárquicamente la clasificación del animal.
+
+A nivel de código dentro del ecosistema de \textit{experta}, esto se programó diferenciando dos tipos de hechos computacionales: los hechos empíricos \texttt{Animal} (las características físicas del ejemplar) y los hechos resolutorios \texttt{Clasificacion} (la taxonomía descubierta). La siguiente estructura muestra un caso real extraído del sistema para deducir un ave:
+
+\begin{lstlisting}[language=Python, caption=Ejemplo Estructural de una Regla en el Motor]
+@Rule(Clasificacion(tipo="vertebrado"),
+      Animal(cubierta_corporal="plumas"),
+      Animal(temperatura="homeotermo"))
+def R020_aves(self):
+    self.inferred["clase"] = "Aves"          # Se guarda en memoria secundaria
+    self.declare(Clasificacion(clase="Aves"))# Se declara para encadenar otras reglas
+\end{lstlisting}
+
+Como observa, el sistema concatena condicionales estrictos lógicos (vertebrado Y plumas Y temperatura homeoterma) para asegurar y emitir deducciones certeras para el siguiente eslabón taxonómico.
 
 \subsection{\textbf{Inference Motor and Algorithmic Strategies}}
-
-El razonamiento automatizado fue fundamentado sobre la biblioteca \textit{experta} en Python. A diferencia de un simple árbol de decisiones procedimental, la inteligencia artificial de este sistema fue provista de dos estrategias lógicas complementarias de inferencia: Encadenamiento hacia Adelante y Encadenamiento hacia Atrás, resueltos mediante implementaciones estructurales diferentes.
+A diferencia de un árbol heurístico convencional programado con estructuras condicionales elementales que preguntan al usuario en una secuencia estática y rígida, la inteligencia artificial de nuestra plataforma se sustenta mediante dos vías lógicas complementarias: 
 
 \subsubsection{\textbf{Forward Chaining y el Algoritmo RETE}}
-La inferencia guiada por los datos opera mediante el encadenamiento hacia adelante sustentado por el algoritmo RETE \cite{forgy1982rete}. En su núcleo, el compilador RETE traduce el conjunto de reglas de producción (condiciones antecedentes) en un Grafo Dirigido Acíclico (DAG) altamente eficiente y en memoria. La red se subdivide fundamentalmente en Nodos Alfa (que evalúan características estáticas unarias como \textit{cubierta\_corporal="pelaje"}) y Nodos Beta (encargados de combinar deductivamente múltiples condiciones). Cuando el especialista suministra un axioma inicial a la memoria de trabajo temporal, este dato ingresa por la raíz propagándose mediante \textit{tokens} a lo largo del grafo experiencial. Sólo si todos los requisitos de una determinada jerarquía se conectan exitosamente, el nodo terminal de la regla dispara su \textit{instanciación}, agregando recursivamente nuevos hechos inferidos (como por ejemplo, el reconocimiento del filo taxonómico o clase biológica) al entorno global. Una vez la propagación en red converge iterativamente a un límite finito, se logra la identificación estática exhaustiva del taxón derivado sin iterar lógicas redundantes, logrando un orden computacional sumamente superior a los modelos de inferencia secuenciales ingenuos.
+El encadenamiento hacia adelante es el funcionamiento habitual, utilizado para deducir la especie basándose en todas las características registradas en pantalla. Opera a través del poderoso algoritmo de \textit{Pattern Matching} RETE \cite{forgy1982rete}. 
+
+En lugar de verificar regla por regla ingenuamente en cada iteración del programa, el algoritmo crea una red entrelazada de nodos validadores bajo memoria una única vez. Cuando el usuario introduce evidencias biológicas iniciales en el sistema, la plataforma las traslada directamente al componente central. Una vez estas satisfacen la red simultánea de condiciones, las reglas entran en fase de acierto declarando las correspondientes clasificaciones biológicas. Estas nuevas clasificaciones alimentan la red retroactivamente de nuevo, originando un ciclo iterativo. Solo cuando ninguna regla adicional resulta válida, el sistema presenta su respuesta al experto.
 
 \subsubsection{\textbf{Backward Chaining o Inferencia Basada en Metas}}
-En contraposición, para validar hipótesis taxonómicas estrictas, el sistema implementa un motor algorítmico guiado por metas lógicas (\textit{Goal-Driven Search}) basado en la evaluación inversa heurística superficial recursiva profunda. Durante su validación, el autómata recibe una hipótesis empírica específica conclusiva a demostrar (\textit{Ej: Clase = Mammalia}). A diferencia del paradigma previo, la rutina extrae de forma abstracta la sintaxis pre-declarada en \textit{experta} operando direccionalmente en reversa; comienza por localizar la meta entre los bloques lógicos terminales (conclusiones) de todas las reglas del set paramétrico biológico.
+Mientras el escenario anterior funciona analizando datos para conseguir respuestas, el sistema está facultado de un encadenamiento hacia atrás útil para que el especialista corrobore de forma directa hipótesis determinísticas propias en forma de pregunta (ej. \textit{¿Es de la orden Carnivora?}).
 
-Al encontrarse la regla resolutoria estructural primaria, esta se incorpora como el nodo vigente primario en un Árbol Formal de Pruebas. Sus pre-condiciones estrictas (antecedentes) mutan lógicamente para concebirse como nuevas Sub-metas obligatorias requeridas. Posteriormente, la estrategia algorítmica resuelve bajo recursión profunda explorando confirmación contra los axiomas observacionales proveídos de primera mano por los usuarios, de tal forma que interviene activando poda sobre cualquier ramificación redundante o dependencias puramente cíclicas. Toda la dinámica computacional asintótica ahorra valioso tiempo procesal evaluando el linaje taxonómico del ejemplar evaluando un subconjunto ínfimo y selectivo de variables morfológicas sin obligar determinismo en variables no concluyentes \cite{shortliffe1976computer}.
+El algoritmo abstrae sus propias reglas, asimila la variable interrogada como un objetivo (o meta) principal y desciende preguntándose en forma de cadena por los requisitos indispensables para validar esa incógnita \cite{shortliffe1976computer}. La lógica recursiva fundamental de este esquema sobre nuestro árbol paramétrico es la siguiente:
 
-La simetría metodológica de los dos esquemas lógicos obliga un nivel superior de trazabilidad pericial; por consiguiente, las capas informáticas subyacentes incorporan una estructura de auditoría unificada integradora, lo cual permite registrar paso a paso su ramificación profunda almacenándola formalmente bajo componentes topológicos transparentes verificables de meta-estado, característica instrumental definitoria de la nueva Inteligencia Artificial Explicable (\textit{XAI} u \textit{Explainable AI}) y el conocimiento experto histórico \cite{feigenbaum1984knowledge}.
+\begin{lstlisting}[language=Python, caption=Algoritmo de Demostración Inversa Recursivo]
+def rule_proven(attribute, expected_value):
+    # 1. Ya fue validado o brindado por el calculador principal
+    if fact_memory_has(attribute, expected_value): return True
+        
+    # 2. Rescata las reglas cuya respuesta genere el resultado esperado    
+    candidate_rules = find_conclusions(attribute, expected_value)
+    
+    # 3. Validacion recursiva descendiente
+    for rule in candidate_rules:
+        conditions_met = True
+        for cond in rule.antecedentes:
+            if not rule_proven(cond.Attribute, cond.Expected):
+                conditions_met = False
+                break
+        
+        if conditions_met: return True # Hipotesis afirmada por sub-elementos taxonómicos
+            
+    return False # Falla en verificar
+\end{lstlisting}
 
-\subsection{\textbf{Graphical Interface Integration}}
-La usabilidad y accesibilidad fue abordada mediante el diseño de una Interfaz Gráfica de Usuario (GUI) construida sobre el framework PyQt5. Esta interfaz no solo sirve como puente para la obtención de parámetros observables bajo los cuales inicializar las premisas del sistema, sino que expone el historial de validación del motor de inferencia. Esto proporciona transparencia cognitiva sobre las razones por las cuales el mecanismo deductivo llegó o falló en llegar a un postulado taxonómico particular.
+\subsection{\textbf{Graphical Interface Integration (GUI)}}
+La accesibilidad de todas las etapas heurísticas previas se concretan en una Interfaz Gráfica de Usuario (GUI) desarrollada bajo conectores de PyQt5. Más que simplemente habilitar elementos formales de interfaz, el desarrollo está centrado en la Inteligencia Artificial Explicable (\textit{XAI} por sus siglas abstractas). 
+
+Cada iteración algorítmica sobre cualquier motor de trazabilidad interacciona de forma reactiva con un marco de texto informativo de auditoría \textit{Log}. En consecuencia, el biólogo de diagnóstico observa cada paso deductorio a detalle (qué axiomas fueron evaluados, iterados, superados u omitidos) validando ante los ojos del público los procesos de juicio cognitivos sin asumir nunca al programa como una caja negra hermética \cite{feigenbaum1984knowledge}.
 
 \section{Results and Discussion}
 

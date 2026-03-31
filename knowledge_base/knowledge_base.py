@@ -707,18 +707,40 @@ class AnimalExpert(KnowledgeEngine):
     # MÉTODO para inferencia de especies desde JSON (post-run)
     # ══════════════════════════════════════════════════════════════════════
     def match_json_species(self):
-        """Después de run(), busca especies del JSON que coincidan."""
+        """Después de run(), busca especies del JSON que coincidan estrictamente, evitando contradicciones tipo Quimera."""
         matched_species = []
         all_facts = {**self.user_facts, **self.inferred}
 
         for item in self._json_rules:
             conds = item.get("condiciones", {})
+            # 1. Comprobar que los requisitos explicitos del animal estan incluidos en lo ingresado
             if all(all_facts.get(k) == v for k, v in conds.items()):
-                matched_species.append(item["nombre"])
-                self._log(f"ESP_{item['id']} {item['nombre']}",
-                          ", ".join(f"{k}={v}" for k, v in conds.items()),
-                          f"especie = '{item['nombre']}'",
-                          [f"especie={item['nombre']}"])
+                
+                # 2. Prevención de contradicciones: 
+                # Si el usuario mezcló "plumas" (Aves) y "amamanta" (Mammalia) la clase final de la regla
+                # pude chocar con la del JSON. Creamos un micro-motor para descubrir la taxonomía base del animal del JSON.
+                test_engine = AnimalExpert()
+                test_engine._json_rules = [] # No nos importa el json recursivo
+                test_engine.reset()
+                for attr, value in conds.items():
+                    test_engine.declare(Animal(**{attr: value}))
+                test_engine.run()
+                
+                # Comparamos la taxonomía nativa del animal vs la impuesta por la quimera del usuario
+                es_contradictorio = False
+                for tax_level in ["tipo", "clase", "orden", "familia"]:
+                    # Si ambos motores determinaron un valor taxonómico, debe coincidir.
+                    if tax_level in test_engine.inferred and tax_level in self.inferred:
+                        if test_engine.inferred[tax_level] != self.inferred[tax_level]:
+                            es_contradictorio = True
+                            break
+                            
+                if not es_contradictorio:
+                    matched_species.append(item["nombre"])
+                    self._log(f"ESP_{item['id']} {item['nombre']}",
+                              ", ".join(f"{k}={v}" for k, v in conds.items()),
+                              f"especie = '{item['nombre']}'",
+                              [f"especie={item['nombre']}"])
 
         if matched_species:
             self.inferred["especie"] = " / ".join(matched_species)

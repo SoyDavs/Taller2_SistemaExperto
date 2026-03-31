@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.28 (MiKTeX 25.12) (preloaded format=pdflatex 2026.3.22)  30 MAR 2026 18:42
+This is pdfTeX, Version 3.141592653-2.6-1.40.28 (MiKTeX 25.12) (preloaded format=pdflatex 2026.3.22)  30 MAR 2026 18:49
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -275,24 +275,7 @@ Package: longtable 2025-10-13 v4.24 Multi-page Table package (DPC)
 \c@LT@chunks=\count314
 \LT@p@ftn=\toks25
 )
-(C:\Program Files\MiKTeX\tex/latex/appendix\appendix.sty
-Package: appendix 2020/02/08 v1.2c extra appendix facilities
-\c@@pps=\count315
-\c@@ppsavesec=\count316
-\c@@ppsaveapp=\count317
-
-
-! LaTeX Error: Command \appendices already defined.
-               Or name \end... illegal, see p.192 of the manual.
-
-See the LaTeX manual or LaTeX Companion for explanation.
-Type  H <return>  for immediate help.
- ...                                              
-                                                  
-l.241   \@ppsaveapp\@pprestoresec}
-                                  
-? 
-) (C:\Program Files\MiKTeX\tex/latex/xcolor\xcolor.sty
+(C:\Program Files\MiKTeX\tex/latex/xcolor\xcolor.sty
 Package: xcolor 2024/09/29 v3.02 LaTeX color extensions (UK)
 
 (C:\Program Files\MiKTeX\tex/latex/graphics-cfg\color.cfg
@@ -313,7 +296,7 @@ Package xcolor Info: Model `wave' substituted by `hsb' on input line 1372.
 )
 (C:\Program Files\MiKTeX\tex/latex/float\float.sty
 Package: float 2001/11/08 v1.3d Float enhancements (AL)
-\c@float@type=\count318
+\c@float@type=\count315
 \float@exts=\toks26
 \float@box=\box64
 \@float@everytoks=\toks27
@@ -324,7 +307,7 @@ File: lstlang1.sty 2025/11/14 1.11b listings language file
 )
 (C:\Program Files\MiKTeX\tex/latex/l3backend\l3backend-pdftex.def
 File: l3backend-pdftex.def 2025-10-09 L3 backend support: PDF output (pdfTeX)
-\l__color_backend_stack_int=\count319
+\l__color_backend_stack_int=\count316
 ) (latex.aux)
 \openout1 = `latex.aux'.
 
@@ -346,16 +329,16 @@ LaTeX Font Info:    ... okay on input line 37.
 -- Lines per column: 56 (exact).
 (C:\Program Files\MiKTeX\tex/context/base/mkii\supp-pdf.mkii
 [Loading MPS to PDF converter (version 2006.09.02).]
-\scratchcounter=\count320
+\scratchcounter=\count317
 \scratchdimen=\dimen188
 \scratchbox=\box66
-\nofMPsegments=\count321
-\nofMParguments=\count322
+\nofMPsegments=\count318
+\nofMParguments=\count319
 \everyMPshowfont=\toks28
-\MPscratchCnt=\count323
+\MPscratchCnt=\count320
 \MPscratchDim=\dimen189
-\MPnumerator=\count324
-\makeMPintoPDFobject=\count325
+\MPnumerator=\count321
+\makeMPintoPDFobject=\count322
 \everyMPtoPDFconversion=\toks29
 ) (C:\Program Files\MiKTeX\tex/latex/epstopdf-pkg\epstopdf-base.sty
 Package: epstopdf-base 2020-01-24 v2.11 Base part for package epstopdf
@@ -365,7 +348,7 @@ Package epstopdf-base Info: Redefining graphics rule for `.eps' on input line 4
 (C:\Program Files\MiKTeX\tex/latex/00miktex\epstopdf-sys.cfg
 File: epstopdf-sys.cfg 2021/03/18 v2.0 Configuration of epstopdf for MiKTeX
 ))
-\c@lstlisting=\count326
+\c@lstlisting=\count323
 LaTeX Font Info:    Trying to load font information for U+msa on input line 72.
 
 
@@ -381,15 +364,44 @@ File: umsb.fd 2013/01/14 v3.01 AMS symbols B
 
 
 {C:/Users/juanb/AppData/Local/MiKTeX/fonts/map/pdftex/pdftex.map}{C:/Program Fi
-les/MiKTeX/fonts/enc/dvips/base/8r.enc}] [2] [3]
-Underfull \hbox (badness 1466) in paragraph at lines 143--144
+les/MiKTeX/fonts/enc/dvips/base/8r.enc}]
+LaTeX Font Info:    Trying to load font information for OT1+pcr on input line 9
+5.
+ (C:\Program Files\MiKTeX\tex/latex/psnfss\ot1pcr.fd
+File: ot1pcr.fd 2001/06/04 font definitions for OT1/pcr.
+)
+LaTeX Font Info:    Font shape `OT1/pcr/m/it' in size <8> not available
+(Font)              Font shape `OT1/pcr/m/sl' tried instead on input line 102.
+ [2]
+
+! LaTeX Error: Invalid UTF-8 byte sequence (�\expandafter).
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.137 ...s afirmada por sub-elementos taxonómicos
+                                                  
+? 
+
+! LaTeX Error: Invalid UTF-8 byte "B3.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.137 ...s afirmada por sub-elementos taxonómicos
+                                                  
+? 
+[3]
+Underfull \hbox (badness 1466) in paragraph at lines 178--179
 []\OT1/ptm/m/n/8 C. Boudry et al., ``Ar-ti-fi-cial In-tel-li-gence in Aquatic B
 io-di-ver-sity Re-search: A PRISMA-Based Sys-tem-atic Re-view,'' \OT1/ptm/m/it/
 8 Di-ver-sity\OT1/ptm/m/n/8 , 2025. DOI:
  []
 
 
-Underfull \hbox (badness 2608) in paragraph at lines 151--152
+Underfull \hbox (badness 2608) in paragraph at lines 186--187
 []\OT1/ptm/m/n/8 X. Geng et al., ``Hy-brid Rule-Based Clas-si-fi-ca-tion by In-
 te-grat-ing Ex-pert Knowl-edge and Data,'' \OT1/ptm/m/it/8 Inf. Sci.\OT1/ptm/m/
 n/8 , vol. 679, Jul. 2024. DOI:
@@ -413,20 +425,23 @@ L3 programming layer <2025-12-24>
  ***********
  ) 
 Here is how much of TeX's memory you used:
- 5642 strings out of 467871
- 85849 string characters out of 5428443
- 694465 words of memory out of 5000000
- 34468 multiletter control sequences out of 15000+600000
- 668110 words of font info for 114 fonts, out of 8000000 for 9000
+ 5985 strings out of 467871
+ 88259 string characters out of 5428443
+ 806097 words of memory out of 5000000
+ 34803 multiletter control sequences out of 15000+600000
+ 671350 words of font info for 123 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
- 57i,5n,65p,1345b,346s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ 57i,5n,65p,999b,1316s stack positions out of 10000i,1000n,20000p,200000b,200000s
 <C:/Program Files/MiKTeX/fonts/type1/public/amsfonts/cm/cmsy7.pfb><C:/Program
- Files/MiKTeX/fonts/type1/urw/times/utmb8a.pfb><C:/Program Files/MiKTeX/fonts/t
-ype1/urw/times/utmbi8a.pfb><C:/Program Files/MiKTeX/fonts/type1/urw/times/utmr8
-a.pfb><C:/Program Files/MiKTeX/fonts/type1/urw/times/utmri8a.pfb>
-Output written on latex.pdf (4 pages, 91644 bytes).
+ Files/MiKTeX/fonts/type1/urw/courier/ucrb8a.pfb><C:/Program Files/MiKTeX/fonts
+/type1/urw/courier/ucrr8a.pfb><C:/Program Files/MiKTeX/fonts/type1/urw/courier/
+ucrro8a.pfb><C:/Program Files/MiKTeX/fonts/type1/urw/times/utmb8a.pfb><C:/Progr
+am Files/MiKTeX/fonts/type1/urw/times/utmbi8a.pfb><C:/Program Files/MiKTeX/font
+s/type1/urw/times/utmr8a.pfb><C:/Program Files/MiKTeX/fonts/type1/urw/times/utm
+ri8a.pfb>
+Output written on latex.pdf (4 pages, 128118 bytes).
 PDF statistics:
- 41 PDF objects out of 1000 (max. 8388607)
+ 56 PDF objects out of 1000 (max. 8388607)
  0 named destinations out of 1000 (max. 500000)
  1 words of extra memory for PDF output out of 10000 (max. 10000000)
 

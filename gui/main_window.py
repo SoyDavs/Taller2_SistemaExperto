@@ -202,51 +202,34 @@ class MainWindow(QMainWindow):
         self._worker.start()
 
     def _run_backward(self, facts_dict: dict):
+        from PyQt5.QtWidgets import QInputDialog
+        
         bc_engine = BackwardChainEngine(facts_dict)
         available = bc_engine.get_available_goals()
-        bc_goal = self._select_bc_goal(facts_dict, available)
-
-        self._worker = InferenceWorker(facts_dict, "backward", bc_goal=bc_goal)
-        self._worker.finished_backward.connect(self._on_bc_done)
-        self._worker.error_occurred.connect(self._on_worker_error)
-        self._worker.start()
+        
+        # Preparar lista de opciones legibles para el usuario
+        items = [g["label"] for g in available]
+        
+        # Solicitar al usuario la meta a probar
+        item, ok = QInputDialog.getItem(self, "Determinar Objetivo (Backward Chaining)", 
+                                        "Seleccione la hipótesis taxonómica que desea validar:", items, 0, False)
+        
+        if ok and item:
+            bc_goal_dict = next(g for g in available if g["label"] == item)
+            bc_goal = (bc_goal_dict["attribute"], bc_goal_dict["value"])
+            
+            self._worker = InferenceWorker(facts_dict, "backward", bc_goal=bc_goal)
+            self._worker.finished_backward.connect(self._on_bc_done)
+            self._worker.error_occurred.connect(self._on_worker_error)
+            self._worker.start()
+        else:
+            # Si el usuario cancela, reactivar el botón
+            self.input_panel.btn_infer.setEnabled(True)
+            self._set_status("ℹ️ Inferencia cancelada por el usuario.")
 
     def _select_bc_goal(self, facts: dict, available: list) -> tuple:
-        """Selecciona automáticamente el objetivo más relevante para BC."""
-        col = facts.get("columna_vertebral")
-        cub = facts.get("cubierta_corporal")
-        ama = facts.get("amamanta_crias")
-        ext = facts.get("extremidades")
-        met = facts.get("metamorfosis")
-        res = facts.get("respiracion")
-
-        if cub == "pelaje" or (col == "sí" and ama == "sí"):
-            return ("clase", "Mammalia")
-        if cub == "plumas":
-            return ("clase", "Aves")
-        if cub == "piel_desnuda" and met == "sí":
-            return ("clase", "Amphibia")
-        if cub == "escamas" and res == "branquial":
-            return ("clase", "Actinopterygii")
-        if cub == "escamas":
-            return ("clase", "Reptilia")
-        if ext == "seis_patas" and cub == "exoesqueleto":
-            return ("clase", "Insecta")
-        if ext == "ocho_patas" and cub == "exoesqueleto":
-            return ("clase", "Arachnida")
-        if ext == "tentáculos":
-            return ("clase", "Cephalopoda")
-        if cub == "concha":
-            return ("clase", "Gastropoda")
-        if col == "sí":
-            return ("tipo", "vertebrado")
-        if col == "no":
-            return ("tipo", "invertebrado")
-
-        for g in available:
-            if g["attribute"] == "tipo":
-                return (g["attribute"], g["value"])
-        return ("tipo", "vertebrado")
+        # Metodo deprecado, pero se mantiene por compatibilidad si se extiende a futuro
+        pass
 
     # ── Callbacks de Workers ──────────────────────────────────────────────────
     def _on_fc_done(self, trace, result, summary, final_fb):
